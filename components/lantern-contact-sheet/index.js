@@ -34,7 +34,7 @@ label small{font:700 .68rem monospace;color:#875841}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.22rem 1rem;margin:.7rem 0 .42rem}
 h3{font:500 1.36rem Georgia,serif;margin:0;overflow-wrap:anywhere}
 output{color:#625745;font-size:.84rem;overflow-wrap:anywhere}
-.grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.48rem}
+.grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.48rem}
 .card{min-width:0;position:relative}
 .tile{display:grid;grid-template-rows:1fr auto;grid-template-columns:minmax(0,1fr);color:inherit;background:#efe2cb;width:100%;height:100%;padding:0;border:1px solid #9e927e;text-align:left;min-width:0;cursor:pointer;font:inherit}
 .tile:hover{border-color:#715e55}
