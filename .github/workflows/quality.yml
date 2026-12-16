@@ -27,3 +27,5 @@ jobs:
       - run: npm pack --dry-run ./components/light-table-compare
       - run: node scripts/accession-label-composer-browser.mjs
       - run: npm pack --dry-run ./components/accession-label-composer
+      - run: node scripts/exhibition-sequence-browser.mjs
+      - run: npm pack --dry-run ./components/exhibition-sequence
