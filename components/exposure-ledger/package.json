@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/exposure-ledger",
+  "version": "1.0.0",
+  "description": "Browser-local lux-hours planning and allowance comparison",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js" } },
+  "types": "./index.d.ts",
+  "license": "MIT",
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "repository": { "type": "git", "url": "git+https://github.com/brajesh31-dev/lantern-ledger-ui.git", "directory": "components/exposure-ledger" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
