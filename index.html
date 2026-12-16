@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lantern Ledger UI | Paper Lantern Archive</title>
-<meta name="description" content="Inspect six paper lantern studies, compare a cut pattern with the assembled shade, prepare a specimen label, and order the exhibition. A browser-native collection by Brajesh Kumar.">
+<meta name="description" content="Inspect six paper lantern studies, compare a cut pattern with the assembled shade, prepare a specimen label, order the exhibition, and record an object’s condition. A browser-native collection by Brajesh Kumar.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#faf8f2">
 <link rel="canonical" href="https://brajesh31-dev.github.io/lantern-ledger-ui/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lantern Ledger UI | Paper Lantern Archive">
-<meta property="og:description" content="A paper lantern exhibition with a contact sheet, paired working drawings, a label composer, and an exhibition planner.">
+<meta property="og:description" content="A paper lantern exhibition with a contact sheet, paired working drawings, a label composer, an exhibition planner, and a condition map.">
 <meta property="og:url" content="https://brajesh31-dev.github.io/lantern-ledger-ui/">
 <meta property="og:image" content="https://brajesh31-dev.github.io/lantern-ledger-ui/art/archive-preview.jpg">
 <meta property="og:image:width" content="900">
@@ -49,7 +49,7 @@
     </section>
 
     <section class="catalog" aria-labelledby="studies">
-      <header class="rule-heading"><h2 id="studies">On the worktable</h2><p>Four working demos</p></header>
+      <header class="rule-heading"><h2 id="studies">On the worktable</h2><p>Five working demos</p></header>
       <article id="lantern-contact-sheet" class="study" aria-labelledby="study-title">
         <figure class="study-art">
           <img src="./art/archive-preview.jpg" width="900" height="600" loading="lazy" alt="Honey oval lantern in the archive’s specimen detail, with paper and frame notes in the open panel">
@@ -153,6 +153,24 @@
             <a href="./components/exhibition-sequence/README.md">Component API</a>
             <a href="./docs/EXHIBITION_SEQUENCE.md">Integration guide</a>
             <a href="./components/exhibition-sequence/index.js" download="exhibition-sequence.js">Download JavaScript <svg class="icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor"/></svg></a>
+          </nav>
+          <p class="status">Standalone JavaScript. No registry release yet.</p>
+        </div>
+      </article>
+      <article id="condition-map" class="study" aria-labelledby="condition-title">
+        <figure class="study-art study-art--compare">
+          <img src="./components/condition-map/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Four numbered conservation regions marked on a sorrel-paper lantern.">
+          <figcaption><span>Fig. 05</span><span>Four regions on the Sorrel lantern</span></figcaption>
+        </figure>
+        <div class="study-copy">
+          <p class="accession">05 <span>Inspect</span></p>
+          <h3 id="condition-title">Condition Map</h3>
+          <p>Follow the dashed line to the folded seam or select it by name. Record what you see, apply the review, and download the committed condition notes as JSON.</p>
+          <a class="primary" href="./components/condition-map/demo.html">Try Condition Map <svg class="icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="m4 12 8-8M6 4h6v6" fill="none" stroke="currentColor"/></svg></a>
+          <nav class="study-nav" aria-label="Condition Map resources">
+            <a href="./components/condition-map/README.md">Component API</a>
+            <a href="./docs/CONDITION_MAP.md">Integration guide</a>
+            <a href="./components/condition-map/index.js" download="condition-map.js">Download JavaScript <svg class="icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor"/></svg></a>
           </nav>
           <p class="status">Standalone JavaScript. No registry release yet.</p>
         </div>
