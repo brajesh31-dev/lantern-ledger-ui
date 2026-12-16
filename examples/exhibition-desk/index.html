@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exhibition Desk · Lantern Ledger UI</title>
+<meta name="description" content="A working Lantern Ledger example that combines Exposure Ledger and Mounting Gauge in one exhibition desk.">
+<style>
+:root{background:#f1ede4;color:#263232;font:1rem/1.55 system-ui,sans-serif}
+body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(18px,6vw,60px)}h1{font:500 clamp(2.7rem,8vw,5.5rem)/.95 Georgia,serif;letter-spacing:-.06em;margin:.2em 0}h2{font:500 1.65rem Georgia,serif}a{color:#784031}section{border-top:1px solid #b4a794;margin-top:2rem;padding:1rem 0}.event{padding:.7rem 1rem;background:#e0e6df;border-left:3px solid #576e61}code{overflow-wrap:anywhere}footer{margin-top:2rem}
+</style>
+<main>
+<p><a href="../../index.html">Lantern Ledger UI gallery</a></p>
+<h1>Exhibition Desk</h1>
+<p>Record a label position and compare a display exposure from one workbench. The example records the latest component event in memory only.</p>
+<p class="event" role="status" id="desk-event">No action recorded.</p>
+<section aria-labelledby="alignment"><h2 id="alignment">Check the label position</h2><ll-mounting-gauge></ll-mounting-gauge></section>
+<section aria-labelledby="opening"><h2 id="opening">Estimate display exposure</h2><ll-exposure-ledger></ll-exposure-ledger></section>
+<footer><a href="../../TEMPLATE.md">Starter guide</a> · <a href="../../README.md">Project documentation</a></footer>
+</main>
+<script type="module" src="./index.js"></script>
+</html>
