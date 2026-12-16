@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a reproducible issue in the collection, demo, or install artifact.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Use sample content. If this involves a vulnerability, credential, or private collection, use the private route in SECURITY.md instead."
+  - type: input
+    id: context
+    attributes:
+      label: Route, revision, and browser
+      description: "Include the source or Pages SHA, or package name and version if the problem is an install."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps with sample records
+      description: "Identify the category, lantern, input method, viewport, and exact sequence."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+      description: "Name the displayed records, open detail, focus target, or artifact if relevant."
+    validations:
+      required: true
