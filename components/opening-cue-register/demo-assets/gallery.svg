@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 430" role="img" aria-label="Opening cue card, with a live stamp and three ordered cues">
+ <rect width="540" height="430" fill="#eee4d3"/>
+ <rect x="57" y="69" width="426" height="284" fill="#bdad98" stroke="#95826e"/>
+ <rect x="46" y="57" width="426" height="284" fill="#fcf5e6" stroke="#95826e"/>
+ <rect x="75" y="86" width="91" height="32" fill="#963d2f"/>
+ <text x="90" y="107" font-family="monospace" font-size="14" fill="#fff8ee">LIVE 02</text>
+ <text x="75" y="163" font-family="Georgia,serif" font-size="28" fill="#392e2a">Open the reading table</text>
+ <path d="M76 197h252m-252 17h201m-201 17h176" stroke="#7f6c5c"/>
+ <path d="M358 302v-72q40-54 80 0v72m-71 0v-69q31-43 62 0v69m-54 0v-66q23-34 46 0v66m-70 0h92" stroke="#a17a60" fill="none"/>
+ <path d="M75 276h185m-185 13h132m-132 13h157" stroke="#a09180"/>
+ <text x="76" y="380" font-family="monospace" font-size="12" fill="#604438">OPENING · MANUAL CUE REGISTER</text>
+</svg>
