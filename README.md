@@ -4,7 +4,7 @@
 
 **A print-like craft archive for the browser.** Browse six original lantern studies, then compare the cut pattern and finished form on a shared light table.
 
-[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html) · [Try Exhibition Sequence](components/exhibition-sequence/demo.html) · [Try Condition Map](components/condition-map/demo.html) · [Try Exposure Ledger](components/exposure-ledger/demo.html) · [Try Mounting Gauge](components/mounting-gauge/demo.html)
+[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html) · [Try Exhibition Sequence](components/exhibition-sequence/demo.html) · [Try Condition Map](components/condition-map/demo.html) · [Try Exposure Ledger](components/exposure-ledger/demo.html) · [Try Mounting Gauge](components/mounting-gauge/demo.html) · [Try Custody Trail](components/custody-trail/demo.html)
 
 <img src="art/archive-preview.jpg" width="845" alt="Lantern Ledger’s contact sheet with the Honey oval specimen open for examination">
 
@@ -36,6 +36,7 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Compare two aligned visual studies | Light Table Compare | The divider compares the same position across two plates. |
 | Prepare a specimen label | Accession Label Composer | See title, accession ID, and provenance together before printing or sharing. |
 | Arrange a visitor route | Exhibition Sequence | Move an exhibit one position and keep its identity, focus, and notes attached. |
+| Trace custody evidence | Custody Trail | Review dated and approximate records without treating them as equivalent. |
 | Align a specimen label | Mounting Gauge | Slide the label, compare the two margins, and record the position. |
 | Estimate a display period | Exposure Ledger | Record a lux-hours estimate against an allowance you provide. |
 | Record a condition observation | Condition Map | Choose a named part of the lantern, apply a review, and export the committed notes. |
@@ -58,7 +59,8 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Exhibition Sequence | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/exhibition-sequence) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/exhibition-sequence-v1.0.0) · [Download JavaScript](components/exhibition-sequence/index.js). |
 | Condition Map | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/condition-map) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/condition-map-v1.0.0) · [Download JavaScript](components/condition-map/index.js). |
 | Exposure Ledger | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/exposure-ledger) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/exposure-ledger-v1.0.0) · [Download JavaScript](components/exposure-ledger/index.js). |
-| Mounting Gauge | Standalone module | [Download JavaScript](components/mounting-gauge/index.js). No registry release yet. |
+| Mounting Gauge | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/mounting-gauge) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/mounting-gauge-v1.0.0) · [Download JavaScript](components/mounting-gauge/index.js). |
+| Custody Trail | Standalone module | [Download JavaScript](components/custody-trail/index.js). No registry release yet. |
 
 After authenticating to **GitHub Packages**, install the published component you need:
 
@@ -238,7 +240,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 
 | Need | Start here |
 | --- | --- |
-| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) · [Exhibition Sequence API](components/exhibition-sequence/README.md) · [Condition Map API](components/condition-map/README.md) · [Exposure Ledger API](components/exposure-ledger/README.md) · [Mounting Gauge API](components/mounting-gauge/README.md) |
+| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) · [Exhibition Sequence API](components/exhibition-sequence/README.md) · [Condition Map API](components/condition-map/README.md) · [Exposure Ledger API](components/exposure-ledger/README.md) · [Mounting Gauge API](components/mounting-gauge/README.md) · [Custody Trail API](components/custody-trail/README.md) |
 | Interact with the original collection | [Demo](components/lantern-contact-sheet/demo.html) |
 | Inspect the archive artwork or layout | [Preview image](art/archive-preview.jpg) · [Gallery](index.html) |
 | Integrate records and listen for view changes | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
