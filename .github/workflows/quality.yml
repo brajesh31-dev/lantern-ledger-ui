@@ -31,3 +31,5 @@ jobs:
       - run: npm pack --dry-run ./components/exhibition-sequence
       - run: node scripts/condition-map-browser.mjs
       - run: npm pack --dry-run ./components/condition-map
+      - run: node scripts/exposure-ledger-browser.mjs
+      - run: npm pack --dry-run ./components/exposure-ledger
