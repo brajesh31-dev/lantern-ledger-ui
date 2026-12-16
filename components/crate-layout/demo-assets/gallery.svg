@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 355" role="img" aria-label="Crate and object footprints at the same scale">
+<defs><pattern id="kraft" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 12 0" stroke="#937654" stroke-opacity=".12"/></pattern></defs>
+<rect x="64" y="51" width="392" height="252" fill="#d3b990" stroke="#765b41"/><rect x="75" y="66" width="370" height="222" fill="#f5e7cf" stroke="#80684f"/><rect x="75" y="66" width="370" height="222" fill="url(#kraft)"/>
+<path d="M50 177h420m-210-139v278" stroke="#867660" stroke-dasharray="4 5"/>
+<g class="part" data-turn="false"><rect x="115" y="93" width="290" height="168" rx="22" fill="#91a69e" fill-opacity=".7" stroke="#364d44" stroke-width="2"/><path d="M135 120h250m-250 114h250" stroke="#486d62" stroke-opacity=".65"/><path d="M260 115v124" stroke="#38534a" stroke-opacity=".75"/><circle cx="260" cy="177" r="5" fill="#403e31"/></g>
+<path d="M75 308v9m370-9v9m-370-4h370" stroke="#765b41"/>
+<text x="260" y="336" text-anchor="middle" fill="#584a3b" font-family="monospace" font-size="11">INTERIOR PLAN · FICTITIOUS SPECIMEN</text>
+</svg>
