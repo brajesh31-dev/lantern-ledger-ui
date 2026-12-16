@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Four numbered conservation regions marked on a sorrel-paper lantern</title>
+<defs>
+ <pattern id="fiber" width="22" height="19" patternUnits="userSpaceOnUse"><path d="M2 3h1m10 9h1m4-5h1" stroke="#826e54" opacity=".29"/></pattern>
+ <linearGradient id="sorrel" x2="100%" y2="16%"><stop stop-color="#994f3e"/><stop offset=".52" stop-color="#eab18b"/><stop offset="1" stop-color="#a35746"/></linearGradient>
+ <path id="lantern" d="M174 245c-50 24-89 67-89 121 0 64 43 104 94 128 31 14 91 14 122 0 51-24 94-64 94-128 0-54-39-97-89-121z"/>
+ <clipPath id="paperform"><use href="#lantern"/></clipPath>
+</defs>
+<path d="M0 0h540v720H0z" fill="#f3e9d2"/><path d="M0 0h540v720H0z" fill="url(#fiber)"/>
+<path d="M38 71h464M38 645h464" stroke="#a58c70"/>
+<path d="M39 181v-18h18m427 0h18v18M39 588v18h18m427 0h18v-18" fill="none" stroke="#927c61"/>
+<g font-family="monospace" fill="#874f40" font-size="14" letter-spacing="1">
+ <text x="39" y="51">LANTERN LEDGER / DESK 05</text><text x="500" y="51" text-anchor="end">LL–C01</text>
+ <text x="40" y="673">RICE PAPER / CANE SUPPORT</text><text x="500" y="673" text-anchor="end">BRAJESH KUMAR</text>
+</g>
+<text x="39" y="123" font-family="Georgia,serif" font-size="54" fill="#2e473e">Condition Map</text>
+<text x="41" y="145" font-family="sans-serif" font-size="15" fill="#57624e">Sorrel lantern · four inspection points</text>
+<path d="M240 192q-3 22 0 51m0 261v32m0-17-9 15m9-15 9 15" fill="none" stroke="#6b4e3c" stroke-width="3"/>
+<use href="#lantern" fill="url(#sorrel)" stroke="#754535" stroke-width="2"/>
+<g clip-path="url(#paperform)" fill="none" stroke="#784338" stroke-width="1.35">
+ <path d="M177 241C91 315 98 448 190 503m15-262c-52 78-54 188 4 262m11-262c-25 76-27 184-5 262m39-262c28 73 28 183 1 262m21-262c56 78 55 188-2 262m21-262c90 75 83 206-8 262"/>
+ <path d="M129 275q112 34 224 0m-245 26q132 41 264 0m-280 27q147 42 294 0m-301 29q155 50 310 0m-306 31q151 50 302 0m-290 30q139 48 278 0m-254 28q114 43 228 0m-197 26q83 33 166 0"/>
+ <path d="M81 240h322v276H81z" fill="url(#fiber)" stroke="none"/>
+</g>
+<path d="M316 255q104 113 2 228" fill="none" stroke="#f8d8a9" stroke-width="3" stroke-dasharray="5 4"/>
+<ellipse cx="240" cy="243" rx="70" ry="10" fill="#5a4838" stroke="#473527"/>
+<ellipse cx="240" cy="501" rx="65" ry="11" fill="#644938" stroke="#473527"/>
+<path d="M243 242h153m-293 126h-47m311 14h75m-203 140h150" fill="none" stroke="#73735d"/>
+<g stroke="#745341" stroke-width="1.5" fill="#f6e7c5">
+ <circle cx="243" cy="242" r="17"/><circle cx="103" cy="368" r="17"/><circle cx="367" cy="382" r="17" fill="#36584d"/><circle cx="239" cy="522" r="17"/>
+</g>
+<g font-family="monospace" font-size="13" fill="#634836" text-anchor="middle">
+ <text x="243" y="247">01</text><text x="103" y="373">02</text><text x="367" y="387" fill="#fff6dc">03</text><text x="239" y="527">04</text>
+</g>
+<g font-family="monospace" font-size="13" fill="#475a49">
+ <text x="421" y="237">COLLAR</text><text x="55" y="353">BODY</text><text x="445" y="377">SEAM</text><text x="396" y="527">TIE</text>
+ <text x="41" y="628">03 · FOLDED SEAM / MONITOR</text>
+</g>
+</svg>
