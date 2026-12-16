@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Condition Map | Lantern Ledger UI</title>
+<meta name="description" content="Review four named areas of the Sorrel lantern, add local notes, and download a JSON condition report.">
+<meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
+<link rel="canonical" href="https://brajesh31-dev.github.io/lantern-ledger-ui/components/condition-map/demo.html">
+<meta property="og:title" content="Condition Map | Sorrel Lantern">
+<meta property="og:image" content="https://brajesh31-dev.github.io/lantern-ledger-ui/components/condition-map/demo-assets/gallery.svg">
+<meta property="og:image:alt" content="Four numbered conservation regions marked on a sorrel-paper lantern.">
+<style>
+:root{color-scheme:light;--page:#f3ead8;--ink:#2d4339;--rust:#844834;--rule:#a69678}
+*{box-sizing:border-box}body{margin:0;background:var(--page);background-image:radial-gradient(#715e4022 .5px,transparent .62px);background-size:17px 19px;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{width:min(68rem,100% - clamp(1.65rem,7vw,6rem));margin-inline:auto}
+a{color:#2d5043;text-underline-offset:.23em}
+a:focus-visible{outline:3px solid #41629a;outline-offset:3px}
+.mast{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.45rem;border-block-end:1px solid var(--rule);padding-block:.86rem;color:var(--rust);font:.72rem/1.4 ui-monospace,monospace;letter-spacing:.035em}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(14rem,.65fr);align-items:end;gap:.75rem 2.7rem;margin-block:clamp(1.6rem,5vw,3.3rem) 1.15rem}
+.intro p:first-child,.guide b{color:var(--rust);font:700 .72rem/1.4 ui-monospace,monospace;letter-spacing:.05em;margin:0}
+h1{font:400 clamp(2.9rem,8vw,5.8rem)/.94 Georgia,serif;letter-spacing:-.052em;margin:.11em 0 .05em}
+.lead{margin:0;color:#49574a;max-width:36ch}
+.guide{margin-block:1rem 1.35rem;border-block-start:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:.85rem 1.6rem;padding-block-start:.7rem}
+.guide p{margin:0;font-size:.88rem}
+footer{border-block-start:1px solid var(--rule);display:flex;gap:.45rem 1.2rem;flex-wrap:wrap;padding-block:.75rem 1rem;font-size:.82rem}
+@media(max-width:41rem){.intro,.guide{grid-template-columns:1fr}.intro{margin-block:1.45rem .88rem}}
+</style>
+</head>
+<body>
+<main>
+<header class="mast"><a href="../../index.html">LANTERN LEDGER / GALLERY</a><span>CONSERVATION DESK</span></header>
+<div class="intro"><div><p>OBJECT REPORT / PAPER &amp; CANE</p><h1>Condition Map.</h1></div>
+<p class="lead">Inspect the Sorrel lantern one area at a time. Mark what you observed, then carry the condition notes out as a local file.</p></div>
+<ll-condition-map></ll-condition-map>
+<section class="guide" aria-label="Inspection notes">
+<p><b>POINT OF INTEREST</b><br>Follow the pale line on the right to the folded joint. Check the return of the fold before moving to the lower tie.</p>
+<p><b>KEEP THE EVIDENCE SEPARATE</b><br>The figure identifies where to look; it does not diagnose damage. Set a review state from your own observation.</p>
+</section>
+<footer><a href="./README.md">Component API</a><a href="./index.js" download="condition-map.js">Download standalone JS</a><span>Local study · no upload</span></footer>
+</main>
+<script type="module" src="./index.js"></script>
+</body></html>
