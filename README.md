@@ -4,7 +4,7 @@
 
 **A print-like craft archive for the browser.** Browse six original lantern studies, then compare the cut pattern and finished form on a shared light table.
 
-[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html)
+[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html) · [Try Exhibition Sequence](components/exhibition-sequence/demo.html)
 
 <img src="art/archive-preview.jpg" width="845" alt="Lantern Ledger’s contact sheet with the Honey oval specimen open for examination">
 
@@ -19,6 +19,7 @@ Lantern Ledger’s first study is **Lantern Contact Sheet**, a standalone browse
 - [⌨️ Filter, inspect, and return](#filter-inspect-and-return)
 - [🔎 Compare two drawings](#compare-two-drawings)
 - [🏷️ Compose an accession label](#compose-an-accession-label)
+- [↕️ Order the exhibition](#order-the-exhibition)
 - [🧭 Architecture](#architecture)
 - [🧪 Run and verify](#run-and-verify)
 - [📚 Documentation and support](#documentation-and-support)
@@ -33,6 +34,7 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Browse a small collection where the image sets context | Lantern Contact Sheet | The reduced sheet remains legible, and details open without a page transition. |
 | Compare two aligned visual studies | Light Table Compare | The divider compares the same position across two plates. |
 | Prepare a specimen label | Accession Label Composer | See title, accession ID, and provenance together before printing or sharing. |
+| Arrange a visitor route | Exhibition Sequence | Move an exhibit one position and keep its identity, focus, and notes attached. |
 | Compare exact specifications | A table or structured side-by-side view | It is easier to compare values when several records remain visible. |
 | Search or facet a large catalog | A dedicated results page | Filtering this local sheet is not an index, query service, or pagination system. |
 | Reference one object externally | A permanent detail route | A local inspection dialog does not give each record a shareable URL. |
@@ -47,13 +49,16 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | GitHub Release archive | Lantern Contact Sheet v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/lantern-contact-sheet-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/lantern-contact-sheet-v1.0.0/brajesh31-dev-lantern-contact-sheet-1.0.0.tgz). |
 | GitHub Packages | Light Table Compare v1.0.0 | [Package details](https://github.com/users/brajesh31-dev/packages/npm/package/light-table-compare). |
 | GitHub Release archive | Light Table Compare v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/light-table-compare-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/light-table-compare-v1.0.0/brajesh31-dev-light-table-compare-1.0.0.tgz). |
-| Accession Label Composer | Standalone module | [Download module](components/accession-label-composer/index.js). |
+| GitHub Packages | Accession Label Composer v1.0.0 | [Package details](https://github.com/users/brajesh31-dev/packages/npm/package/accession-label-composer). |
+| GitHub Release archive | Accession Label Composer v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/accession-label-composer-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/accession-label-composer-v1.0.0/brajesh31-dev-accession-label-composer-1.0.0.tgz). |
+| Exhibition Sequence | Standalone module | [Download JavaScript](components/exhibition-sequence/index.js). No registry release yet. |
 
 After authenticating to **GitHub Packages**, install the published component you need:
 
 ```sh
 npm install @brajesh31-dev/lantern-contact-sheet@1.0.0 --registry=https://npm.pkg.github.com
 npm install @brajesh31-dev/light-table-compare@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/accession-label-composer@1.0.0 --registry=https://npm.pkg.github.com
 ```
 
 The command targets GitHub Packages, not public npm. For a project that uses multiple registries, you can set `@brajesh31-dev:registry=https://npm.pkg.github.com` in the project's `.npmrc` and leave other package scopes on their normal registries. Do not commit authentication credentials.
@@ -171,6 +176,10 @@ Keep meaningful labels outside the drawings. If the user needs to compare two in
 
 The proof does not allocate identifiers or replace the main collection record.
 
+## Order the exhibition
+
+[Try Exhibition Sequence](components/exhibition-sequence/demo.html). Move the folded lotus shade up to put it first, then move it down to restore the original order. The activation focuses the same record’s control and announces the new position. At either end, the unavailable direction leaves the order unchanged. Hosts can receive the new ordered IDs through `exhibitionsequencechange`. Nothing is sent or persisted by the component. See the [integration guide](docs/EXHIBITION_SEQUENCE.md) for event and keyboard examples.
+
 ## Architecture
 
 ```mermaid
@@ -210,6 +219,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 | Detail navigation | Previous and Next stay inside the selected category. |
 | Reveal controls | The native slider and stop buttons expose the corresponding two-plate state. |
 | Keyboard and exit | Tab reaches controls, Escape closes the detail view, and focus returns to the correct tile. |
+| Reorder without dragging | A directional command updates the room order and announces the committed position. |
 | Narrow viewport and reduced motion | The page does not overflow sideways; labels and controls remain available. |
 | Release verification | Check the exact site revision, downloaded artifact, and installed package separately if publishing. |
 
@@ -217,7 +227,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 
 | Need | Start here |
 | --- | --- |
-| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) |
+| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) · [Exhibition Sequence API](components/exhibition-sequence/README.md) |
 | Interact with the original collection | [Demo](components/lantern-contact-sheet/demo.html) |
 | Inspect the archive artwork or layout | [Preview image](art/archive-preview.jpg) · [Gallery](index.html) |
 | Integrate records and listen for view changes | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
