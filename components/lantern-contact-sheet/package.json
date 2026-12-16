@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/lantern-contact-sheet",
+  "version": "1.0.0",
+  "description": "Filter and inspect original lantern studies in an accessible local contact sheet.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-ledger-ui.git",
+    "directory": "components/lantern-contact-sheet"
+  },
+  "homepage": "https://brajesh31-dev.github.io/lantern-ledger-ui/components/lantern-contact-sheet/demo.html",
+  "keywords": [
+    "web-components",
+    "lantern",
+    "contact-sheet",
+    "gallery",
+    "lantern-ledger"
+  ]
+}
