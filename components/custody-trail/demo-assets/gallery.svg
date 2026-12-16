@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460" role="img" aria-label="Three dated custody records and an evidence dossier">
+ <rect width="540" height="460" fill="#e8e0d3"/>
+ <rect x="48" y="49" width="444" height="362" fill="#f6f2e8" stroke="#b0a193"/>
+ <path d="M86 112v222" stroke="#696e63" stroke-width="1.5"/>
+ <g fill="#f6f2e8" stroke="#77786c" stroke-width="2"><circle cx="86" cy="138" r="5"/><circle cx="86" cy="212" r="5"/><circle cx="86" cy="285" r="5"/></g>
+ <circle cx="86" cy="212" r="5" fill="#943526"/>
+ <g font-family="monospace" font-size="12" fill="#5f4a40"><text x="111" y="141">1937 / REGISTER</text><text x="111" y="214">c. 1948 / LABEL</text><text x="111" y="289">1982 / ACCESSION</text></g>
+ <rect x="264" y="113" width="198" height="215" fill="#dce5df" stroke="#80968d"/>
+ <rect x="283" y="135" width="100" height="23" fill="#eee2d3" stroke="#89574b"/>
+ <text x="291" y="150" font-family="monospace" font-size="11" fill="#6e3026">APPROXIMATE</text>
+ <path d="M283 186h143m-143 13h112m-112 13h128m-128 32h64" stroke="#586b63"/>
+ <circle cx="424" cy="278" r="20" fill="none" stroke="#83998e"/><circle cx="424" cy="278" r="14" fill="none" stroke="#83998e" stroke-dasharray="2 3"/>
+ <text x="69" y="376" font-family="monospace" font-size="11" fill="#5f4a40">CUSTODY / EVIDENCE REGISTER</text>
+</svg>
