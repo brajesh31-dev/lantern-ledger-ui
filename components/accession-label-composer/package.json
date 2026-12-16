@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/accession-label-composer",
+  "version": "1.0.0",
+  "description": "Compose, preview, and export a small museum accession label locally.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-ledger-ui.git",
+    "directory": "components/accession-label-composer"
+  },
+  "homepage": "https://brajesh31-dev.github.io/lantern-ledger-ui/components/accession-label-composer/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "accession",
+    "print-label",
+    "lantern-ledger"
+  ]
+}
