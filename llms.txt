@@ -1,0 +1,14 @@
+# Lantern Ledger UI
+
+> Nine standalone, browser-native components and an illustrated collection gallery by Brajesh Kumar. The demos are public; the GitHub Packages registry is separate from npmjs.com.
+
+## Start here
+
+- [Component registry](https://brajesh31-dev.github.io/lantern-ledger-ui/r/registry.json): nine source-copy items for browser modules.
+
+- [Project README](README.md): component list, API examples, install commands, and release downloads.
+- [Starter guide](TEMPLATE.md): build a copy, update canonical links, and verify the result.
+- [Exhibition desk](examples/exhibition-desk/index.html): a live composed example with two controls and their emitted events.
+- [Architecture](docs/ARCHITECTURE.md): module and gallery design.
+- [Accessibility](docs/ACCESSIBILITY.md): interaction and verification guidance.
+- [License](LICENSE): license for included code and artwork as described in the README.
