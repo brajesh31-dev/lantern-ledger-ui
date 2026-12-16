@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exhibition Sequence · Lantern Ledger UI</title>
+<meta name="description" content="Use Exhibition Sequence to arrange paper lanterns in visitor order with native buttons and accessible feedback.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/lantern-ledger-ui/components/exhibition-sequence/demo.html">
+<style>
+body{background:#f0eae0;color:#211e19;margin:0;padding:clamp(1rem,5vw,4rem);font:16px/1.5 system-ui,sans-serif}
+.layout,header{max-width:54rem;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:.7rem;border-bottom:1px solid #d1c6b5;padding-bottom:.6rem;margin-bottom:1.15rem}
+header span{font:700 .7rem/1.45 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:#655447}
+a{color:#752c22;text-underline-offset:.2em}
+.guide{display:flex;gap:.5rem 1.2rem;flex-wrap:wrap;align-items:baseline;padding:1rem 0;font-size:.86rem;color:#473c31}
+.guide strong{font:700 .72rem/1.45 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.guide p{margin:0}
+</style>
+<header><a href="../../index.html">Lantern Ledger UI</a><span>Installation studies</span></header>
+<main class="layout"><ll-exhibition-sequence></ll-exhibition-sequence>
+<footer class="guide"><strong>Planning note</strong><p>Use the arrows to shape the route from doorway to exit. Nothing is saved or sent.</p></footer></main>
+<script type="module">
+import './index.js';
+document.querySelector('ll-exhibition-sequence').items=[
+{id:'LL-024',motif:'drum',title:'Gauze drum lantern',note:'Introduce the bamboo rib structure at the doorway.'},
+{id:'LL-031',motif:'lotus',title:'Folded lotus shade',note:'Use the center plinth for the radial folds.'},
+{id:'LL-047',motif:'lattice',title:'Lattice parade lantern',note:'Finish beside the cut-paper studies.'}
+];
+</script></html>
