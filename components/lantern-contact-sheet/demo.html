@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lantern Contact Sheet · Lantern Ledger UI</title><meta name="description" content="Filter six original lantern studies by construction and inspect the selected form."><style>
+*{box-sizing:border-box}body{margin:0;background:#f1ebdd;color:#3b5147;font:1rem/1.55 system-ui,sans-serif}main{width:min(69rem,calc(100% - 2rem));margin:2rem auto 3rem}.kicker{font:700 .75rem monospace;letter-spacing:.16em;color:#855949;text-transform:uppercase}h1{font:500 clamp(2.5rem,8vw,4.95rem)/1 Georgia,serif;margin:.3em 0 .25em;letter-spacing:-.045em}header{border-bottom:1px solid #aca28d;margin-bottom:1rem;padding-bottom:.6rem}p{max-width:59ch}a{color:#486957}footer{border-top:1px solid #a6ad98;margin-top:1.1rem;padding-top:.7rem;overflow-wrap:anywhere}@media(max-width:660px){main{margin-top:1rem}}
+</style></head><body><main><header><a href="../../index.html">Lantern Ledger gallery</a><p class="kicker">Craft index / 01 · Paper and frame</p><h1>Lantern Contact Sheet</h1><p>Choose a construction family and open a lantern to inspect the original paper study. Navigation stays within your current category.</p></header>
+<ll-lantern-contact-sheet></ll-lantern-contact-sheet>
+<footer><a href="https://github.com/brajesh31-dev/lantern-ledger-ui/tree/main/components/lantern-contact-sheet">Component source and install documentation</a> · <a href="./index.js" download>Download standalone browser module</a></footer></main><script type="module">
+import './index.js';
+const specimens=[
+ ['apricot-barrel','Apricot barrel','Ribbed paper','Vermilion wash over straight cane ribs, finished with a dark collar.','apricot','A vermilion ribbed paper barrel lantern.'],
+ ['dawn-lotus','Dawn lotus','Folded forms','Apricot paper folds meet in a broad petal-shaped shoulder.','petal','A pale apricot folded lotus lantern.'],
+ ['celadon-pear','Celadon pear','Ribbed paper','Celadon paper stretched across bowed vertical ribs.','celadon','A celadon lantern with bowed ribs and tapered shoulders.'],
+ ['blue-lattice','Blue lattice','Lattice','Ink-blue panels crossed by fine bamboo spans and small diamond marks.','ink','An ink-blue paper lantern with a bamboo lattice.'],
+ ['honey-oval','Honey oval','Ribbed paper','Ochre paper on an oval frame, with close ribs around the center.','honey','A honey-colored oval paper lantern with narrow ribs.'],
+ ['plum-lotus','Plum lotus','Folded forms','Muted vermilion sheets gather into layered petal folds.','plum','A plum-colored lotus lantern with paper folds.']
+];
+document.querySelector('ll-lantern-contact-sheet').records=specimens.map(([id,title,category,description,hue,alt])=>({id,title,category,description,hue,alt,image:new URL('./demo-assets/'+id+'.webp',import.meta.url).href}));
+</script></body></html>
