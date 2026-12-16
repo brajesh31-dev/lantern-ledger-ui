@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" width="540" height="720">
+<title>Three numbered paper lantern labels on a vermilion exhibition planning rail</title>
+<defs><pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M1 9l3-1m4-6 3-1m-1 11 2-1" stroke="#8e6747" stroke-opacity=".27" stroke-width=".45"/></pattern><symbol id="drum" viewBox="0 0 64 72"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H44M18 59h28M17 12c-15 9-15 39 0 47h30c16-8 16-38 0-47ZM29 12c-6 9-6 39 0 47m6-47c6 9 6 39 0 47M32 3v9m0 47v8"/></g></symbol></defs>
+<path fill="#f1e3ca" d="M0 0h540v720H0z"/><path fill="url(#weave)" d="M0 0h540v720H0z"/>
+<path stroke="#926b4a" fill="none" d="M33 33h474v654H33z"/>
+<text x="52" y="76" fill="#853527" font-family="monospace" font-size="16" letter-spacing="3">INSTALLATION DESK / 04</text>
+<text x="52" y="131" fill="#302418" font-family="Georgia,serif" font-size="43">Visitor sequence</text>
+<path fill="#7e3028" d="M57 178h426v464H57z"/><path fill="#9e4335" d="M62 182h416v453H62z"/>
+<path stroke="#f4cfaa" stroke-opacity=".75" stroke-dasharray="3 6" d="M85 193v435m370-435v435"/>
+<g transform="translate(95 216)"><path d="M3 6h360v103H3z" fill="#63281f"/><path d="M0 0h360v103H0z" fill="#fff3dc"/><path d="M66 10v84" stroke="#b08d5f"/><text x="14" y="59" fill="#8a3427" font-family="Georgia" font-size="32">01</text><use href="#drum" x="78" y="18" width="54" height="65" color="#64372b"/><text x="144" y="47" fill="#34271a" font-family="Georgia" font-size="23">Gauze drum</text><text x="145" y="71" fill="#774837" font-family="monospace" font-size="13">LL-024 · ENTRY</text></g>
+<g transform="translate(103 348)"><path d="M3 6h360v103H3z" fill="#63281f"/><path d="M0 0h360v103H0z" fill="#e7ead8"/><path d="M66 10v84" stroke="#909b81"/><text x="14" y="59" fill="#8a3427" font-family="Georgia" font-size="32">02</text><path d="M83 60q2-12 23-11-17-9-12-23l17 17 10-24 5 26 18-8q-4 16-20 27l-19 2Z" fill="none" stroke="#375652" stroke-width="2"/><text x="150" y="47" fill="#34271a" font-family="Georgia" font-size="23">Folded lotus</text><text x="151" y="71" fill="#4c574b" font-family="monospace" font-size="13">LL-031 · CENTER</text></g>
+<g transform="translate(95 480)"><path d="M3 6h360v103H3z" fill="#63281f"/><path d="M0 0h360v103H0z" fill="#fbdfbe"/><path d="M66 10v84" stroke="#aa845f"/><text x="14" y="59" fill="#8a3427" font-family="Georgia" font-size="32">03</text><path d="M106 20h18l11 12v40h-40V32zM96 35h38m-38 17h38m-28-18v38m18-38v38" stroke="#663f2a" fill="none" stroke-width="2"/><text x="147" y="47" fill="#34271a" font-family="Georgia" font-size="23">Lattice parade</text><text x="148" y="71" fill="#774837" font-family="monospace" font-size="13">LL-047 · EXIT</text></g>
+<text x="52" y="671" fill="#853527" font-family="monospace" font-size="13" letter-spacing="2">LANTERN LEDGER · ROOM ORDER STUDY</text>
+</svg>
