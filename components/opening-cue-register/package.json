@@ -1,0 +1,31 @@
+{
+  "name": "@brajesh31-dev/opening-cue-register",
+  "version": "1.0.0",
+  "description": "Browser-local manual opening cue register with hold and reset",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-ledger-ui.git",
+    "directory": "components/opening-cue-register"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
