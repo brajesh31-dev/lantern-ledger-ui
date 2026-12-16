@@ -4,7 +4,7 @@
 
 **A print-like craft archive for the browser.** Browse six original lantern studies, then compare the cut pattern and finished form on a shared light table.
 
-[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html)
+[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html)
 
 <img src="art/archive-preview.jpg" width="845" alt="Lantern Ledger’s contact sheet with the Honey oval specimen open for examination">
 
@@ -18,6 +18,7 @@ Lantern Ledger’s first study is **Lantern Contact Sheet**, a standalone browse
 - [📦 Use the standalone module](#use-the-standalone-module)
 - [⌨️ Filter, inspect, and return](#filter-inspect-and-return)
 - [🔎 Compare two drawings](#compare-two-drawings)
+- [🏷️ Compose an accession label](#compose-an-accession-label)
 - [🧭 Architecture](#architecture)
 - [🧪 Run and verify](#run-and-verify)
 - [📚 Documentation and support](#documentation-and-support)
@@ -31,6 +32,7 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | --- | --- | --- |
 | Browse a small collection where the image sets context | Lantern Contact Sheet | The reduced sheet remains legible, and details open without a page transition. |
 | Compare two aligned visual studies | Light Table Compare | The divider compares the same position across two plates. |
+| Prepare a specimen label | Accession Label Composer | See title, accession ID, and provenance together before printing or sharing. |
 | Compare exact specifications | A table or structured side-by-side view | It is easier to compare values when several records remain visible. |
 | Search or facet a large catalog | A dedicated results page | Filtering this local sheet is not an index, query service, or pagination system. |
 | Reference one object externally | A permanent detail route | A local inspection dialog does not give each record a shareable URL. |
@@ -43,12 +45,15 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | GitHub Pages | Published gallery | [Open the hosted gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) for demos and downloads. The site and registry package are verified separately. |
 | GitHub Packages | Lantern Contact Sheet v1.0.0 | [Package details](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/lantern-contact-sheet); authenticate to GitHub Packages before installing. |
 | GitHub Release archive | Lantern Contact Sheet v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/lantern-contact-sheet-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/lantern-contact-sheet-v1.0.0/brajesh31-dev-lantern-contact-sheet-1.0.0.tgz). |
-| Light Table Compare package | Not yet advertised | Use the standalone module until a versioned package is verified. |
+| GitHub Packages | Light Table Compare v1.0.0 | [Package details](https://github.com/users/brajesh31-dev/packages/npm/package/light-table-compare). |
+| GitHub Release archive | Light Table Compare v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/light-table-compare-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/light-table-compare-v1.0.0/brajesh31-dev-light-table-compare-1.0.0.tgz). |
+| Accession Label Composer | Standalone module | [Download module](components/accession-label-composer/index.js). |
 
-After authenticating to **GitHub Packages**, install the published contact sheet with:
+After authenticating to **GitHub Packages**, install the published component you need:
 
 ```sh
 npm install @brajesh31-dev/lantern-contact-sheet@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/light-table-compare@1.0.0 --registry=https://npm.pkg.github.com
 ```
 
 The command targets GitHub Packages, not public npm. For a project that uses multiple registries, you can set `@brajesh31-dev:registry=https://npm.pkg.github.com` in the project's `.npmrc` and leave other package scopes on their normal registries. Do not commit authentication credentials.
@@ -137,6 +142,35 @@ If a category cannot stand on its own as text, revise it before relying on color
 
 Keep meaningful labels outside the drawings. If the user needs to compare two incompatible crops or independent dimensions, present the images side by side instead.
 
+## Compose an accession label
+
+[Try Accession Label Composer](components/accession-label-composer/demo.html). Enter the **Object title**, **Accession ID**, and **Provenance note**. The proof is designed as a 90 × 55 mm label in print. **Copy label text** and **Download label text** export plain text, not the printed layout.
+
+```html
+<ll-accession-label-composer id="accession-label"></ll-accession-label-composer>
+<script type="module">
+  import "./accession-label-composer.js";
+  const composer = document.querySelector("#accession-label");
+  composer.label = {
+    title: "Honey oval",
+    accessionId: "LL-05",
+    provenance: "Rice paper over a cane frame.",
+  };
+  composer.addEventListener("accessionlabelexport", ({ detail }) => {
+    console.log(detail.label.accessionId, detail.method);
+  });
+</script>
+```
+
+| Interface | Meaning |
+| --- | --- |
+| `label` | Host-provided `{title, accessionId, provenance}`. |
+| `value` | Frozen valid label snapshot, or `null` while invalid. |
+| `exportText` | Plain-text form of the label. |
+| `accessionlabelexport` | Frozen `{label, text, method}` after clipboard success or a local download request. |
+
+The proof does not allocate identifiers or replace the main collection record.
+
 ## Architecture
 
 ```mermaid
@@ -153,6 +187,7 @@ flowchart LR
 
 - **Runtime:** [one module](components/lantern-contact-sheet/index.js) registers `ll-lantern-contact-sheet` and owns the sheet and detail view.
 - **Second runtime:** [Light Table Compare](components/light-table-compare/index.js) manages the two plate records and their shared reveal position independently.
+- **Third runtime:** [Accession Label Composer](components/accession-label-composer/index.js) owns a form, label proof, and local export.
 - **Fixture:** [the isolated demo](components/lantern-contact-sheet/demo.html) supplies the six paper lantern examples.
 - **Gallery:** [root HTML](index.html), [gallery styles](studio.css), and [preview art](art/archive-preview.jpg) introduce the study. They are not runtime dependencies.
 
@@ -182,7 +217,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 
 | Need | Start here |
 | --- | --- |
-| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) |
+| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) |
 | Interact with the original collection | [Demo](components/lantern-contact-sheet/demo.html) |
 | Inspect the archive artwork or layout | [Preview image](art/archive-preview.jpg) · [Gallery](index.html) |
 | Integrate records and listen for view changes | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
