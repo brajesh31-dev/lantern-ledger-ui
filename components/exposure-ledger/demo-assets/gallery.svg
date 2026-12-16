@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="720" viewBox="0 0 540 720">
+<title>Light-meter aperture and an exposure scale</title>
+<rect width="540" height="720" fill="#ebe5d6"/>
+<path d="M52 54h436v612H52z" fill="#f9f5e9" stroke="#4e4f46" stroke-width="2"/>
+<path d="M96 118h348M96 564h348" fill="none" stroke="#7c7a6a" stroke-width="2"/>
+<path d="M205 242h130v229H205z" fill="#e7dfce" stroke="#293031" stroke-width="3"/>
+<circle cx="270" cy="308" r="44" fill="#f9f5e9" stroke="#293031" stroke-width="3"/>
+<path d="M244 308h52m-26-26v52M224 391h92M224 412h54M224 433h72" stroke="#293031" stroke-width="3"/>
+<path d="M270 181v-35m62 51 23-26m-147 26-22-26" stroke="#894425" stroke-width="4" stroke-linecap="round"/>
+<path d="M95 531h350m-350 0v-17m35 17v-8m35 8v-17m35 17v-8m35 8v-17m35 17v-8m35 8v-17m35 17v-8m35 8v-17m35 17v-8m35 8v-17" stroke="#293031" stroke-width="2"/>
+<path d="M96 535h280" stroke="#894425" stroke-width="5"/>
+<g fill="#293031" font-family="monospace" font-size="22" letter-spacing="2"><text x="96" y="100">LIGHT STUDY</text><text x="96" y="610">EXPOSURE LEDGER</text></g>
+</svg>
