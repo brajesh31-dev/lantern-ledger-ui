@@ -39,3 +39,5 @@ jobs:
       - run: npm pack --dry-run ./components/custody-trail
       - run: node scripts/crate-layout-browser.mjs
       - run: npm pack --dry-run ./components/crate-layout
+      - run: node scripts/opening-cue-register-browser.mjs
+      - run: npm pack --dry-run ./components/opening-cue-register
