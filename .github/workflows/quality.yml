@@ -37,3 +37,5 @@ jobs:
       - run: npm pack --dry-run ./components/mounting-gauge
       - run: node scripts/custody-trail-browser.mjs
       - run: npm pack --dry-run ./components/custody-trail
+      - run: node scripts/crate-layout-browser.mjs
+      - run: npm pack --dry-run ./components/crate-layout
