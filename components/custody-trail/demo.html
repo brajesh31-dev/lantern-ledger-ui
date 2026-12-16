@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Custody Trail · Lantern Ledger</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1ede4;color:#263232;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:clamp(20px,6vw,70px)}
+small,.eyebrow,button time{font:600 11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em}
+h1{font:500 clamp(3rem,9vw,6.2rem)/.94 Georgia,serif;letter-spacing:-.065em;margin:.08em 0 .16em}p{max-width:51ch}
+.desk{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(18px,4vw,52px);margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid #afa598;align-items:start}
+fieldset{border:0;margin:0 0 .7rem;padding:0;display:flex;gap:.45rem 1rem;flex-wrap:wrap}legend{margin-bottom:.5rem}label{font-size:.9rem;min-height:34px;display:flex;align-items:center;gap:.3rem}input{accent-color:#953326}
+ol{padding-left:24px;margin:0;position:relative;list-style:none;border-left:1px solid #8a8c85}
+li{position:relative}li::before{position:absolute;left:-29px;top:1.45rem;width:9px;height:9px;border:1px solid #626c67;background:#f1ede4;border-radius:50%;content:''}
+li:has([aria-current=true])::before{background:#953326;border-color:#953326}
+li+li{border-top:1px solid #c2b9ac}
+button{font:inherit;text-align:left;border:0;padding:.65rem .65rem;width:100%;background:none;color:inherit;min-height:48px}
+button strong,button time{display:block}button time{color:#6c4c3f;margin-bottom:.2rem}
+button[aria-current=true]{color:#78291f;background:#efe0d3}
+button:focus-visible,input:focus-visible{outline:3px solid #8e2e22;outline-offset:2px}
+.dossier{position:relative;isolation:isolate;margin:0;padding:1.1rem clamp(18px,5vw,40px) 1.5rem;background:#dce5e1;border:1px solid #879892;min-height:260px;overflow:hidden}
+.dossier svg{position:absolute;inset:auto -30px -40px auto;width:215px;z-index:-1;color:#536e64;opacity:.2}
+.dossier h2{font:500 clamp(1.8rem,5vw,3.4rem)/1 Georgia,serif;letter-spacing:-.045em;margin:.55rem 0}
+.dossier .stamp{display:inline-block;padding:.32rem .55rem;border:1px solid #89574b;color:#6e3026;background:#eee2d3}
+[hidden]{display:none!important}
+@media(max-width:680px){.desk{grid-template-columns:1fr}.dossier svg{width:170px}}
+</style>
+<main><p class="eyebrow">Lantern Ledger / Studio study 08</p><h1>Custody Trail</h1><p>A change of hands leaves a record, not always an exact date. Inspect an entry or narrow the list to confirmed records without turning an estimate into a fact.</p>
+<ll-custody-trail></ll-custody-trail><p><small>Fictional collection data · for interaction testing</small></p></main>
+<script type="module" src="./index.js"></script>
