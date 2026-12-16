@@ -1,0 +1,15 @@
+{
+  "name": "@brajesh31-dev/condition-map",
+  "version": "1.0.0",
+  "description": "Annotate four named areas of an archive specimen and export a local condition report.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "sideEffects": ["./index.js"],
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "repository": { "type": "git", "url": "git+https://github.com/brajesh31-dev/lantern-ledger-ui.git", "directory": "components/condition-map" },
+  "homepage": "https://brajesh31-dev.github.io/lantern-ledger-ui/components/condition-map/demo.html",
+  "keywords": ["web-components", "condition-report", "lantern-ledger", "annotations", "museum"]
+}
