@@ -21,6 +21,7 @@ jobs:
       - run: npx --no-install playwright install --with-deps chromium
       - run: npm audit --audit-level=high
       - run: npm run build
+      - run: node scripts/verify-registry.mjs
       - run: npm run test:browser
       - run: npm pack --dry-run ./components/lantern-contact-sheet
       - run: node scripts/light-table-compare-browser.mjs
@@ -39,5 +40,8 @@ jobs:
       - run: npm pack --dry-run ./components/custody-trail
       - run: node scripts/crate-layout-browser.mjs
       - run: npm pack --dry-run ./components/crate-layout
-      - run: node scripts/opening-cue-register-browser.mjs
-      - run: npm pack --dry-run ./components/opening-cue-register
+      - name: Check the starter archive manifest
+        run: |
+          git ls-files | sed 's#^#lantern-ledger-ui/#' > "$RUNNER_TEMP/template-paths.txt"
+          node scripts/template-manifest.mjs "$RUNNER_TEMP/template-paths.txt"
+      - run: node scripts/starter-browser.mjs
