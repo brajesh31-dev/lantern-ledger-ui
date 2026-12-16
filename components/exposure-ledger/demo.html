@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exposure Ledger · Lantern Ledger UI</title>
+<meta name="description" content="Estimate lux-hours against your own display planning allowance. A local-only working demo.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf9f2;color:#252b2d;font:1rem/1.5 system-ui,sans-serif}
+main{width:min(69rem,calc(100% - 2rem));margin:0 auto;padding:clamp(1.2rem,4vw,3rem) 0 3rem}
+header{display:grid;grid-template-columns:minmax(0,1fr) 8rem;align-items:end;column-gap:2rem;margin-bottom:1.6rem}
+a{color:#794027;text-underline-offset:.22em}h1{margin:.24em 0 .12em;font:clamp(2.1rem,7vw,5.3rem)/.94 Georgia,serif;letter-spacing:-.045em}p{margin:.55rem 0 0}
+small{display:block;font:700 .75rem monospace;letter-spacing:.11em;text-transform:uppercase}
+img{width:100%;display:block;height:auto}
+@media(max-width:530px){header{grid-template-columns:minmax(0,1fr) 4rem;column-gap:.75rem}}
+</style>
+<script type="module" src="./index.js"></script>
+</head>
+<body>
+<main>
+<header><div><small><a href="../../index.html">Lantern Ledger UI</a> / Study 06</small><h1>Exposure Ledger</h1><p>Estimate display exposure under a fixed lighting plan.</p></div><img src="./demo-assets/gallery.svg" width="540" height="720" alt=""></header>
+<ll-exposure-ledger></ll-exposure-ledger>
+</main>
+</body>
+</html>
