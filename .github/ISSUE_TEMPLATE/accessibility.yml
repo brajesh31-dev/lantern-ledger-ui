@@ -1,0 +1,25 @@
+name: Accessibility report
+description: Report a barrier with keyboard, touch, contrast, focus, or assistive technology.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Route, browser, and input
+      description: "Include versions, device or viewport, and any relevant assistive technology, zoom, forced colors, or reduced motion."
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task and sequence
+      description: "For example, choose a category, inspect a lantern, move within detail, or press Escape and resume browsing."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+      description: "Describe the visual or spoken result and where focus ended. Distinguish emulated and physical touch."
+    validations:
+      required: true
