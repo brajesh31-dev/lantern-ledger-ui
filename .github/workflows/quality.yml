@@ -25,3 +25,5 @@ jobs:
       - run: npm pack --dry-run ./components/lantern-contact-sheet
       - run: node scripts/light-table-compare-browser.mjs
       - run: npm pack --dry-run ./components/light-table-compare
+      - run: node scripts/accession-label-composer-browser.mjs
+      - run: npm pack --dry-run ./components/accession-label-composer
