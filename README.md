@@ -4,7 +4,7 @@
 
 **A print-like craft archive for the browser.** Browse six original lantern studies, then compare the cut pattern and finished form on a shared light table.
 
-[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html) · [Try Exhibition Sequence](components/exhibition-sequence/demo.html) · [Try Condition Map](components/condition-map/demo.html) · [Try Exposure Ledger](components/exposure-ledger/demo.html) · [Try Mounting Gauge](components/mounting-gauge/demo.html) · [Try Custody Trail](components/custody-trail/demo.html) · [Try Crate Layout](components/crate-layout/demo.html) · [Try Opening Cue Register](components/opening-cue-register/demo.html)
+[Exhibition desk example](examples/exhibition-desk/index.html) · [Starter guide](TEMPLATE.md) · [Use this template](https://github.com/brajesh31-dev/lantern-ledger-ui/generate) · [Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html) · [Try Accession Label Composer](components/accession-label-composer/demo.html) · [Try Exhibition Sequence](components/exhibition-sequence/demo.html) · [Try Condition Map](components/condition-map/demo.html) · [Try Exposure Ledger](components/exposure-ledger/demo.html) · [Try Mounting Gauge](components/mounting-gauge/demo.html) · [Try Custody Trail](components/custody-trail/demo.html) · [Try Crate Layout](components/crate-layout/demo.html)
 
 <img src="art/archive-preview.jpg" width="845" alt="Lantern Ledger’s contact sheet with the Honey oval specimen open for examination">
 
@@ -26,6 +26,24 @@ Lantern Ledger’s first study is **Lantern Contact Sheet**, a standalone browse
 - [📚 Documentation and support](#documentation-and-support)
 - [⚖️ License and artwork](#license-and-artwork)
 
+## Distribution channels
+
+| Channel | What you get |
+| --- | --- |
+| [GitHub Pages](https://brajesh31-dev.github.io/lantern-ledger-ui/) | All nine playable demos and standalone JavaScript downloads. |
+| GitHub Packages | A separate scoped package for each component; GitHub Packages authentication may be required. |
+| [GitHub Releases](https://github.com/brajesh31-dev/lantern-ledger-ui/releases) | Immutable component archives, checksums, and the source starter and ready-to-serve static bundle when published. |
+| [GitHub template](https://github.com/brajesh31-dev/lantern-ledger-ui/generate) | Create a new project from the source without copying its Git history. |
+| [Component registry](https://brajesh31-dev.github.io/lantern-ledger-ui/r/registry.json) | Copy one standalone module with its MIT notice into an existing app. |
+
+Choose any slug from the package table below. For a registry install, replace `condition-map` with that slug:
+
+```sh
+npx shadcn@latest add https://brajesh31-dev.github.io/lantern-ledger-ui/r/condition-map.json
+```
+
+The CLI writes `public/lantern-ledger/condition-map.js`; import or serve that module from your project. This is source distribution, not a React component or a public npm package.
+
 ## Open the archive
 
 Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**, or **Lattice** to narrow the sheet, then open a named lantern for its description. Previous and Next in the detail view move within the current category. Closing the view returns to the sheet so you can compare another specimen.
@@ -36,7 +54,6 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Compare two aligned visual studies | Light Table Compare | The divider compares the same position across two plates. |
 | Prepare a specimen label | Accession Label Composer | See title, accession ID, and provenance together before printing or sharing. |
 | Arrange a visitor route | Exhibition Sequence | Move an exhibit one position and keep its identity, focus, and notes attached. |
-| Rehearse the opening | Opening Cue Register | Issue, hold, resume, and finish cues without timers. |
 | Check rectangular clearance | Crate Layout | Rotate a footprint and record an orientation that fits. |
 | Trace custody evidence | Custody Trail | Review dated and approximate records without treating them as equivalent. |
 | Align a specimen label | Mounting Gauge | Slide the label, compare the two margins, and record the position. |
@@ -64,7 +81,6 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Mounting Gauge | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/mounting-gauge) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/mounting-gauge-v1.0.0) · [Download JavaScript](components/mounting-gauge/index.js). |
 | Custody Trail | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/custody-trail) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/custody-trail-v1.0.0) · [Download JavaScript](components/custody-trail/index.js). |
 | Crate Layout | GitHub Packages / GitHub Release | [Package](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/crate-layout) · [v1.0.0 archive](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/crate-layout-v1.0.0) · [Download JavaScript](components/crate-layout/index.js). |
-| Opening Cue Register | Standalone module | [Download JavaScript](components/opening-cue-register/index.js). No registry release yet. |
 
 After authenticating to **GitHub Packages**, install the published component you need:
 
@@ -72,6 +88,12 @@ After authenticating to **GitHub Packages**, install the published component you
 npm install @brajesh31-dev/lantern-contact-sheet@1.0.0 --registry=https://npm.pkg.github.com
 npm install @brajesh31-dev/light-table-compare@1.0.0 --registry=https://npm.pkg.github.com
 npm install @brajesh31-dev/accession-label-composer@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/exhibition-sequence@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/condition-map@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/exposure-ledger@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/mounting-gauge@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/custody-trail@1.0.0 --registry=https://npm.pkg.github.com
+npm install @brajesh31-dev/crate-layout@1.0.0 --registry=https://npm.pkg.github.com
 ```
 
 The command targets GitHub Packages, not public npm. For a project that uses multiple registries, you can set `@brajesh31-dev:registry=https://npm.pkg.github.com` in the project's `.npmrc` and leave other package scopes on their normal registries. Do not commit authentication credentials.
@@ -244,7 +266,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 
 | Need | Start here |
 | --- | --- |
-| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) · [Exhibition Sequence API](components/exhibition-sequence/README.md) · [Condition Map API](components/condition-map/README.md) · [Exposure Ledger API](components/exposure-ledger/README.md) · [Mounting Gauge API](components/mounting-gauge/README.md) · [Custody Trail API](components/custody-trail/README.md) · [Crate Layout API](components/crate-layout/README.md) · [Opening Cue Register API](components/opening-cue-register/README.md) |
+| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) · [Accession Label Composer API](components/accession-label-composer/README.md) · [Exhibition Sequence API](components/exhibition-sequence/README.md) · [Condition Map API](components/condition-map/README.md) · [Exposure Ledger API](components/exposure-ledger/README.md) · [Mounting Gauge API](components/mounting-gauge/README.md) · [Custody Trail API](components/custody-trail/README.md) · [Crate Layout API](components/crate-layout/README.md) |
 | Interact with the original collection | [Demo](components/lantern-contact-sheet/demo.html) |
 | Inspect the archive artwork or layout | [Preview image](art/archive-preview.jpg) · [Gallery](index.html) |
 | Integrate records and listen for view changes | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
