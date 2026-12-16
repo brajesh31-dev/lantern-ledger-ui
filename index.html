@@ -28,7 +28,7 @@
       <span>LANTERN LEDGER UI</span>
     </a>
     <p>LIGHT STUDY <span>/</span> CRAFT INDEX</p>
-    <nav aria-label="Project navigation"><a href="#lantern-contact-sheet">Study 01</a><a href="#light-table-compare">Study 02</a><a href="./README.md">Guide</a><a href="https://github.com/brajesh31-dev/lantern-ledger-ui">Source</a></nav>
+    <nav aria-label="Project navigation"><a href="#lantern-contact-sheet">Study 01</a><a href="#light-table-compare">Study 02</a><a href="#accession-label-composer">Study 03</a><a href="./README.md">Guide</a><a href="https://github.com/brajesh31-dev/lantern-ledger-ui">Source</a></nav>
   </header>
   <main id="main">
     <section class="intro" aria-labelledby="archive">
@@ -49,7 +49,7 @@
     </section>
 
     <section class="catalog" aria-labelledby="studies">
-      <header class="rule-heading"><h2 id="studies">The studies</h2><p>01–02 / COMPONENTS &amp; DEMOS</p></header>
+      <header class="rule-heading"><h2 id="studies">The studies</h2><p>01–03 / COMPONENTS &amp; DEMOS</p></header>
       <article id="lantern-contact-sheet" class="study" aria-labelledby="study-title">
         <figure class="study-art">
           <img src="./art/archive-preview.jpg" width="900" height="600" loading="lazy" alt="Honey oval lantern in the archive’s specimen detail, with paper and frame notes in the open panel">
@@ -93,6 +93,36 @@
           <nav class="study-nav" aria-label="Light Table Compare resources">
             <a href="./components/light-table-compare/README.md">Component API</a>
             <a href="./components/light-table-compare/index.js" download="light-table-compare.js">Download Compare JS <svg class="icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor"/></svg></a>
+          </nav>
+          <section class="install" aria-label="Install Light Table Compare">
+            <p class="install-label">GitHub Packages / v1.0.0</p>
+            <div class="install-command">
+              <code tabindex="0" id="install-light-table-compare">npm install @brajesh31-dev/light-table-compare@1.0.0 --registry=https://npm.pkg.github.com</code>
+              <button type="button" data-copy="install-light-table-compare" aria-label="Copy Light Table Compare install command" hidden>Copy</button>
+            </div>
+            <p class="status">Authenticate to GitHub Packages first. This command does not use the public npm registry.</p>
+            <div class="install-links">
+              <a href="https://github.com/users/brajesh31-dev/packages/npm/package/light-table-compare">Package details</a>
+              <a href="https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/light-table-compare-v1.0.0/brajesh31-dev-light-table-compare-1.0.0.tgz">Download .tgz</a>
+              <a href="https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/light-table-compare-v1.0.0">Release &amp; checksums</a>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article id="accession-label-composer" class="study" aria-labelledby="accession-title">
+        <figure class="study-art study-art--compare">
+          <img src="./components/accession-label-composer/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A rice-paper accession label with indigo registration marks, title, identifier, and provenance note.">
+          <figcaption><span>FIG. 03 / ACCESSION LABEL PROOF</span><span>IDENTITY · MATERIAL · DISPLAY</span></figcaption>
+        </figure>
+        <div class="study-copy">
+          <p class="accession">LL–03 <span>CATALOG LABELS</span></p>
+          <h3 id="accession-title">Accession Label Composer</h3>
+          <p>Compose a compact object label as you edit. Give a specimen its catalog identity and preview the printable result before sharing it.</p>
+          <a class="primary" href="./components/accession-label-composer/demo.html">Try Accession Label Composer <svg class="icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="m4 12 8-8M6 4h6v6" fill="none" stroke="currentColor"/></svg></a>
+          <nav class="study-nav" aria-label="Accession Label Composer resources">
+            <a href="./components/accession-label-composer/README.md">Component API</a>
+            <a href="./components/accession-label-composer/index.js" download="accession-label-composer.js">Download Label JS <svg class="icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor"/></svg></a>
           </nav>
           <p class="status">Available as standalone JavaScript. Versioned package links are added only after verification.</p>
         </div>
