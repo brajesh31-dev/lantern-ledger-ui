@@ -76,3 +76,18 @@ figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.2
 @media(forced-colors:active) {
   .primary, .paper, .accession span { border:1px solid ButtonText; }
 }
+
+.study + .study { border-block-start:0; }
+.study-art--compare { background:#e2e6d8; }
+.study-art--compare img { background:#f2ead8; }
+.install { max-width:100%; border-block-start:1px solid var(--rule); padding-block-start:.65rem; margin-block-start:.75rem; }
+.install-label { color:var(--rust); margin:0 0 .42rem; font:700 .68rem/1.46 var(--mono); letter-spacing:.06em; }
+.install-command { display:flex; align-items:stretch; gap:.38rem; }
+.install-command code { flex:1; min-width:0; padding:.44rem .5rem; background:#eae0c5; border:1px solid #ae9d7c; overflow-wrap:anywhere; font:.72rem/1.44 var(--mono); }
+.install-command button { flex:none; min-height:2.6rem; padding:.4rem .62rem; background:var(--paper-light); color:#274e42; border:1px solid var(--rule); font:600 .74rem/1.35 system-ui,sans-serif; cursor:pointer; }
+.install-command button:hover { background:#e4ebd8; }
+.install-command button:focus-visible, .install-command code:focus-visible { outline:3px solid #4a5f93; outline-offset:3px; }
+.study-copy .install .status { margin:.34rem 0 .44rem; }
+.install-links { display:flex; flex-wrap:wrap; gap:.3rem .8rem; font-size:.78rem; }
+.sr-only { position:absolute; inline-size:1px; block-size:1px; margin:0; clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
+.study-art--compare img { width:min(100%,21rem); margin-inline:auto; }
