@@ -33,3 +33,5 @@ jobs:
       - run: npm pack --dry-run ./components/condition-map
       - run: node scripts/exposure-ledger-browser.mjs
       - run: npm pack --dry-run ./components/exposure-ledger
+      - run: node scripts/mounting-gauge-browser.mjs
+      - run: npm pack --dry-run ./components/mounting-gauge
