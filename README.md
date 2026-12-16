@@ -2,21 +2,22 @@
 
 # Lantern Ledger UI
 
-**A print-like craft archive for the browser.** Filter six original paper lantern studies and open a specimen without leaving the collection behind.
+**A print-like craft archive for the browser.** Browse six original lantern studies, then compare the cut pattern and finished form on a shared light table.
 
-[Gallery source](index.html) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Component API](components/lantern-contact-sheet/README.md)
+[Live gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) · [Try Lantern Contact Sheet](components/lantern-contact-sheet/demo.html) · [Try Light Table Compare](components/light-table-compare/demo.html)
 
 <img src="art/archive-preview.jpg" width="845" alt="Lantern Ledger’s contact sheet with the Honey oval specimen open for examination">
 
 </div>
 
-Lantern Ledger’s first study is **Lantern Contact Sheet**, a standalone browser component for browsing a small set of records. The demo separates category selection from object inspection and keeps the current category in view as you move between records. Replace the six paper lantern fixtures with your own records and images without taking the gallery layout with them.
+Lantern Ledger’s first study is **Lantern Contact Sheet**, a standalone browser component for browsing a small set of records. The demo separates category selection from object inspection and keeps the current category in view as you move between records. Replace the six paper lantern fixtures with your own records and images without taking the gallery layout with them. **Light Table Compare** is a separate control for revealing two registered images on one surface; it is not a different view of the contact sheet.
 
 ## Contents
 
 - [🏮 Open the archive](#open-the-archive)
 - [📦 Use the standalone module](#use-the-standalone-module)
 - [⌨️ Filter, inspect, and return](#filter-inspect-and-return)
+- [🔎 Compare two drawings](#compare-two-drawings)
 - [🧭 Architecture](#architecture)
 - [🧪 Run and verify](#run-and-verify)
 - [📚 Documentation and support](#documentation-and-support)
@@ -29,6 +30,7 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 | Goal | Choose | Why |
 | --- | --- | --- |
 | Browse a small collection where the image sets context | Lantern Contact Sheet | The reduced sheet remains legible, and details open without a page transition. |
+| Compare two aligned visual studies | Light Table Compare | The divider compares the same position across two plates. |
 | Compare exact specifications | A table or structured side-by-side view | It is easier to compare values when several records remain visible. |
 | Search or facet a large catalog | A dedicated results page | Filtering this local sheet is not an index, query service, or pagination system. |
 | Reference one object externally | A permanent detail route | A local inspection dialog does not give each record a shareable URL. |
@@ -37,9 +39,19 @@ Start in **All** to see the full set. Choose **Ribbed paper**, **Folded forms**,
 
 | Route | Status | Use |
 | --- | --- | --- |
-| Browser JavaScript | Source available in this tree | Copy [the module](components/lantern-contact-sheet/index.js) as `lantern-contact-sheet.js`, then serve it alongside your HTML. The gallery download returns the same file. |
-| GitHub Pages | Intended gallery and demo host | The project declares canonical URLs for deployment. Verify the deployed revision separately. |
-| GitHub Packages and versioned archives | Verified separately from the gallery | Use registry commands or archive links only after a version is published and confirmed. |
+| Browser JavaScript | Available from source | Download [Lantern Contact Sheet](components/lantern-contact-sheet/index.js) or [Light Table Compare](components/light-table-compare/index.js) and serve the module with your HTML. |
+| GitHub Pages | Published gallery | [Open the hosted gallery](https://brajesh31-dev.github.io/lantern-ledger-ui/) for demos and downloads. The site and registry package are verified separately. |
+| GitHub Packages | Lantern Contact Sheet v1.0.0 | [Package details](https://github.com/brajesh31-dev/lantern-ledger-ui/pkgs/npm/lantern-contact-sheet); authenticate to GitHub Packages before installing. |
+| GitHub Release archive | Lantern Contact Sheet v1.0.0 | [Release and checksums](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/tag/lantern-contact-sheet-v1.0.0) or [download the .tgz](https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/lantern-contact-sheet-v1.0.0/brajesh31-dev-lantern-contact-sheet-1.0.0.tgz). |
+| Light Table Compare package | Not yet advertised | Use the standalone module until a versioned package is verified. |
+
+After authenticating to **GitHub Packages**, install the published contact sheet with:
+
+```sh
+npm install @brajesh31-dev/lantern-contact-sheet@1.0.0 --registry=https://npm.pkg.github.com
+```
+
+The command targets GitHub Packages, not public npm. For a project that uses multiple registries, you can set `@brajesh31-dev:registry=https://npm.pkg.github.com` in the project's `.npmrc` and leave other package scopes on their normal registries. Do not commit authentication credentials.
 
 ### Minimal integration
 
@@ -98,6 +110,33 @@ The component does not require the archive’s artwork. Give every visible card 
 
 If a category cannot stand on its own as text, revise it before relying on color-coded cards. Keep the archive navigation in the page’s reading order and never require an animation to signal which category is active.
 
+## Compare two drawings
+
+[Try Light Table Compare](components/light-table-compare/demo.html) to reveal the **Cut paper pattern** or **Assembled lantern**. Use the reveal slider for a continuous split, or use **Show left**, **Split evenly**, and **Show right**. Use matched image dimensions and align the subjects before passing them to the component: it reveals the layers but does not correct their positioning.
+
+```html
+<ll-light-table-compare id="light-table"></ll-light-table-compare>
+<script type="module">
+  import "./light-table-compare.js";
+  const table = document.querySelector("#light-table");
+  table.left = { label: "Cut paper pattern", src: "./pattern.svg", alt: "Pattern cut from rice paper" };
+  table.right = { label: "Assembled lantern", src: "./lantern.svg", alt: "Lantern assembled on a ribbed frame" };
+  table.position = 50;
+  table.addEventListener("lighttablecomparechange", ({ detail }) => {
+    console.log(detail.position, detail.source);
+  });
+</script>
+```
+
+| Interface | Meaning |
+| --- | --- |
+| `left`, `right` | Plate records with a `label` and optional `src` and `alt`. |
+| `position` | Reveal position from 0 to 100. |
+| `value` | State snapshot containing `position`, `left`, and `right`. |
+| `lighttablecomparechange` | Reports the new position and whether the change came from the `slider`, direct `plate` input, or a `stop` button. |
+
+Keep meaningful labels outside the drawings. If the user needs to compare two incompatible crops or independent dimensions, present the images side by side instead.
+
 ## Architecture
 
 ```mermaid
@@ -113,6 +152,7 @@ flowchart LR
 ```
 
 - **Runtime:** [one module](components/lantern-contact-sheet/index.js) registers `ll-lantern-contact-sheet` and owns the sheet and detail view.
+- **Second runtime:** [Light Table Compare](components/light-table-compare/index.js) manages the two plate records and their shared reveal position independently.
 - **Fixture:** [the isolated demo](components/lantern-contact-sheet/demo.html) supplies the six paper lantern examples.
 - **Gallery:** [root HTML](index.html), [gallery styles](studio.css), and [preview art](art/archive-preview.jpg) introduce the study. They are not runtime dependencies.
 
@@ -133,6 +173,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 | Gallery link and download | **Try Lantern Contact Sheet** opens the actual study, and **Download JS** provides the standalone module. |
 | Filter change | The selected native radio and displayed records agree. |
 | Detail navigation | Previous and Next stay inside the selected category. |
+| Reveal controls | The native slider and stop buttons expose the corresponding two-plate state. |
 | Keyboard and exit | Tab reaches controls, Escape closes the detail view, and focus returns to the correct tile. |
 | Narrow viewport and reduced motion | The page does not overflow sideways; labels and controls remain available. |
 | Release verification | Check the exact site revision, downloaded artifact, and installed package separately if publishing. |
@@ -141,7 +182,7 @@ In a separate terminal, run `npm run test:browser` for the integrated browser ch
 
 | Need | Start here |
 | --- | --- |
-| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) |
+| Component data and events | [Lantern Contact Sheet API](components/lantern-contact-sheet/README.md) · [Light Table Compare API](components/light-table-compare/README.md) |
 | Interact with the original collection | [Demo](components/lantern-contact-sheet/demo.html) |
 | Inspect the archive artwork or layout | [Preview image](art/archive-preview.jpg) · [Gallery](index.html) |
 | Integrate records and listen for view changes | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
