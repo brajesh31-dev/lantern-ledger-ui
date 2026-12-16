@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a useful and distinct collection interaction or integration.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What is the visitor trying to accomplish?
+      description: "Explain where the current filter/detail flow falls short and what result the visitor needs."
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: How would someone use it?
+      description: "Include a non-drag path, what cancellation or dismissal does, and a way to verify the accepted result."
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Component or host?
+      description: "Say whether this is an independent control, a change to an existing control, or a responsibility of the embedding page."
